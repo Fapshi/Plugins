@@ -1,0 +1,84 @@
+/* Fapshi settings section — WooCommerce → Settings → Payments → Fapshi */
+
+.fapshi-hero {
+	display: flex;
+	gap: 24px;
+	align-items: flex-start;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-left: 4px solid #3f5cfd;
+	border-radius: 4px;
+	padding: 28px 28px 24px;
+	margin: 16px 0;
+	max-width: 960px;
+	box-sizing: border-box;
+}
+
+.fapshi-hero__content {
+	flex: 1;
+	min-width: 0;
+}
+
+.fapshi-hero__title {
+	font-size: 1.3em;
+	font-weight: 600;
+	color: #1d2327;
+	margin: 0 0 10px;
+	padding: 0;
+	border: none;
+}
+
+.fapshi-hero__desc {
+	color: #50575e;
+	margin: 0 0 18px;
+	font-size: 13px;
+	line-height: 1.6;
+}
+
+.fapshi-hero__features {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	gap: 8px 16px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.fapshi-hero__features li {
+	color: #50575e;
+	font-size: 13px;
+	padding-left: 14px;
+	position: relative;
+	margin: 0;
+}
+
+.fapshi-hero__features li::before {
+	content: '\203a';
+	position: absolute;
+	left: 0;
+	color: #3f5cfd;
+	font-weight: 700;
+}
+
+.fapshi-hero__logo {
+	flex-shrink: 0;
+	display: flex;
+	align-items: flex-start;
+	padding-left: 8px;
+}
+
+.fapshi-hero__logo img {
+	width: 140px;
+	height: auto;
+	display: block;
+}
+
+@media (max-width: 782px) {
+	.fapshi-hero {
+		flex-direction: column-reverse;
+	}
+
+	.fapshi-hero__features {
+		grid-template-columns: 1fr;
+	}
+}

@@ -1,0 +1,35 @@
+# Claude Code internal
+.claude/
+CLAUDE.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Dev-only files (tests, configs, build tooling — not needed to use the plugin)
+tests/
+phpunit.xml
+phpcs.xml.dist
+composer.lock
+.distignore
+
+# Composer dev packages (only autoloader ships with the plugin)
+vendor/bin/
+vendor/dealerdirect/
+vendor/doctrine/
+vendor/myclabs/
+vendor/nikic/
+vendor/phar-io/
+vendor/phpcsstandards/
+vendor/phpunit/
+vendor/sebastian/
+vendor/squizlabs/
+vendor/theseer/
+vendor/wp-coding-standards/
+
+# Release zips
+dist/
