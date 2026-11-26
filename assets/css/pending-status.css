@@ -1,0 +1,62 @@
+/* Fapshi pending-payment polling UI */
+
+.fapshi-pending-status {
+    margin: 1.5em 0;
+    padding: 1em 1.5em;
+    border-left: 4px solid #f0a500;
+    background: #fffbf0;
+    font-size: 1em;
+    line-height: 1.6;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5em;
+    box-sizing: border-box;
+}
+
+.fapshi-pending-status--success {
+    border-color: #2ea44f;
+    background: #f0fff4;
+}
+
+.fapshi-pending-status--failed {
+    border-color: #d73a49;
+    background: #fff0f0;
+}
+
+.fapshi-pending-status__spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: fapshi-spin 0.75s linear infinite;
+    vertical-align: middle;
+    margin-right: 0.5em;
+}
+
+@keyframes fapshi-spin {
+    to { transform: rotate(360deg); }
+}
+
+.fapshi-success-logo {
+    height: 1.5em;
+    width: auto;
+    vertical-align: middle;
+    border-radius: 50%;
+    margin-right: 0.4em;
+}
+
+.fapshi-pending-status__retry {
+    margin-left: auto;
+}
+
+.fapshi-pending-status__hint {
+    display: block;
+    width: 100%;
+    margin-top: 0.3em;
+    padding-left: 1.75em; /* aligns under the text, past the spinner */
+    font-size: 0.875em;
+    color: #6b7280;
+}
